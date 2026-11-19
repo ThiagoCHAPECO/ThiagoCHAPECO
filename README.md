@@ -1,32 +1,41 @@
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Engenharia de Software na UniCesumar**. Atualmente, meu foco principal é o ecossistema **Java** e **Spring Boot**, buscando ter uma **visão "raio-x"** de como as coisas funcionam por baixo dos panos no desenvolvimento de software. Além disso, expandindo meu repertório backend utilizando **Python** com **FastAPI** para desenvolvimento ágil e moderno de APIs.
+Sou Thiago Gimenes, com formação em **Engenharia de Software pela UniCesumar** e foco profissional em **Análise de Projetos, Gestão de Projetos e PMO**.
 
-Tenho o o objetivo de me tornar um **Desenvolvedor Full Stack** completo e buscar novas oportunidades no mercado.
+Atualmente, atuo como **Assistente de Requisitos**, apoiando projetos por meio do levantamento de necessidades, documentação de regras de negócio, mapeamento de processos e alinhamento entre stakeholders e equipes técnicas.
+
+Minha experiência em **Sucesso do Cliente, Gestão de Contas B2B e implementação de sistemas** contribui para minha visão de negócio, acompanhamento de indicadores e identificação de riscos. Busco aplicar essa bagagem na organização das demandas e no apoio a entregas alinhadas aos objetivos de cada projeto.
+
+Fui atleta de futebol de alto rendimento por **11 anos**, com passagens pela **Chapecoense e pelo Maringá FC**, desenvolvendo disciplina, resiliência e colaboração.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+### 🎯 Atuação em projetos
 
-#### 🖥️ Backend
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+- Apoio a projetos conduzidos pelo **PMO**, contribuindo para a definição e o entendimento das demandas.
+- Levantamento e documentação de requisitos para apoiar a definição do escopo.
+- Alinhamento de necessidades e expectativas entre áreas de negócio e TI.
+- Mapeamento de processos **AS-IS e TO-BE**, identificando oportunidades de melhoria.
+- Elaboração de especificações funcionais e protótipos para validação das soluções.
+- Identificação de riscos e acompanhamento de indicadores a partir da experiência em negócios e gestão de contas.
 
-#### 🎨 Front-end
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+---
 
-#### 🗄️ Bancos de Dados
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+### 🛠️ Conhecimentos e ferramentas
 
-#### ☁️ DevOps & Metodologias Ágeis
-![Azure DevOps](https://img.shields.io/badge/azure_devops-%230078D6.svg?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Scrum](https://img.shields.io/badge/scrum-%23000000.svg?style=for-the-badge&logo=scrumalliance&logoColor=white)
+- **Projetos e processos** — análise de requisitos, documentação funcional, modelagem de processos e validação com stakeholders.
+- **Gestão e colaboração** — Azure DevOps, Scrum, Git e GitHub.
+- **Dados** — SQL, PostgreSQL e MySQL.
+- **Base técnica** — Java, Spring Boot, Python, FastAPI, HTML, CSS e JavaScript.
 
-#### 🔧 Ferramentas e Controle de Versão
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+---
+
+### 🚀 Objetivo profissional
+
+Atuar como **Analista de Projetos**, contribuindo com a organização das demandas, comunicação entre equipes, acompanhamento das entregas e melhoria dos processos. Sigo aprofundando meus conhecimentos em **Gestão de Projetos e PMO**, conectando minha experiência em negócios à formação técnica.
+
+---
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/thiago-gimenes-090b352ab/)
